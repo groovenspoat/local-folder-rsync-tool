@@ -1,0 +1,209 @@
+# .rsync-ignore - Exclusion patterns for rsync
+#
+# This file contains patterns for files and directories that should be
+# excluded from synchronization. Use this to skip temporary files, caches,
+# version control directories, and other files that don't need to be backed up.
+#
+# Usage:
+#   EXCLUDES_FILE=.rsync-ignore ./script.sh /source /destination
+#
+# Pattern syntax:
+#   - Lines starting with # are comments
+#   - Patterns are relative to the source directory
+#   - Use / at the end to match directories only
+#   - Use * for wildcards
+#   - Use ** to match any path component
+
+#==============================================================================
+# System Files
+#==============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.Trash-*/
+.directory
+
+#==============================================================================
+# Development Artifacts
+#==============================================================================
+
+# Version Control
+.git/
+.gitignore
+.gitattributes
+.svn/
+.hg/
+.bzr/
+CVS/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+.yarn/
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Ruby
+*.gem
+.bundle/
+vendor/bundle/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+# Rust
+target/
+Cargo.lock
+
+# Go
+vendor/
+
+#==============================================================================
+# IDE and Editor Files
+#==============================================================================
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+#==============================================================================
+# Build Artifacts and Caches
+#==============================================================================
+
+# Build directories
+build/
+dist/
+out/
+target/
+*.build/
+
+# Cache directories
+.cache/
+.temp/
+.tmp/
+cache/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.app
+
+#==============================================================================
+# Temporary Files
+#==============================================================================
+
+# General temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.log
+
+# Lock files
+*.lock
+.lock
+
+#==============================================================================
+# Media Processing
+#==============================================================================
+
+# Thumbnails and previews
+.thumbnails/
+thumbs/
+
+# Partial downloads
+*.part
+*.crdownload
+*.download
+
+#==============================================================================
+# Database Files (usually shouldn't be synced)
+#==============================================================================
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+#==============================================================================
+# Custom Exclusions
+#==============================================================================
+
+# Add your custom patterns below this line
